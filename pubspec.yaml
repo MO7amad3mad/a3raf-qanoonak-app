@@ -1,0 +1,43 @@
+name: a3raf_qanoonak
+description: اعرف قانونك — تطبيق مرجعي للقوانين السودانية (Flutter).
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  provider: ^6.1.2
+  supabase_flutter: ^2.8.0
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+  geolocator: ^13.0.2
+  shimmer: ^3.0.0
+  google_fonts: ^6.2.1
+  url_launcher: ^6.3.0
+  cupertino_icons: ^1.0.8
+  flutter_dotenv: ^5.2.1
+  http: ^1.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/splash_logo.png
+    - assets/images/app_icon.png
+    - assets/env/app.env
+    - src/assets/laws_data/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/images/app_icon.png

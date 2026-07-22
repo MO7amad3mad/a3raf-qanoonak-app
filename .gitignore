@@ -1,0 +1,19 @@
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+web-build/
+.env
+.env.local
+.DS_Store
+
+# Flutter
+.dart_tool/
+build/
+*.iml
+assets/env/
+assets/env/app.env
+*.env
+
